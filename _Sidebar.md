@@ -1,2 +1,2 @@
 Topics
-* [Page 2]()
+* [Implicit Procedures](https://github.com/josepfontm/EOVmitigation/wiki/Implicit-Procedures)
