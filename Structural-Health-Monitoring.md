@@ -1,1 +1,1 @@
-Welcome to the EOVmitigation wiki!
+Structural Health Monitoring is 
